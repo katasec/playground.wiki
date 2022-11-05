@@ -5,11 +5,11 @@ Deploy [Relay Bridge](https://github.com/Azure/azure-relay-bridge) in a spoke vn
                              │          │
                              │          │
                              │          │
-                   TCP:16161 │          │                    TCP:16161
+                   TCP:16161 │          │                    TCP:22
 ┌──────────┐      ┌────────┐ │          │   ┌────────┐    ┌────────────┐
 │  Ark     │      │        │ │          │   │        │    │            │
-│  Client  ├──────►azbridge├─┼──────┐ ┌─┼───►azbridge├────► Database   │
-│          │      │        │ │      │ │ │   │        │    │            │
+│  Client  ├──────►azbridge├─┼──────┐ ┌─┼───►azbridge|    |  Linux     |
+|          |      |        |        | |     |in spoke├────► Server     │
 └──────────┘      └────────┘        │ │     └────────┘    └────────────┘
                                  ┌──▼─┴───┐
                                  │ Per    |
