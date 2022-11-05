@@ -14,8 +14,8 @@ Deploy Relay Bridge in a spoke vnet for the use of SSH/RDP connectivity. If succ
 |          |      |        |        | |     |in spoke├────► Server     │
 └──────────┘      └────────┘        │ │     └────────┘    └────────────┘
                                  ┌──▼─┴───┐
-                                 │ Per    |
-                                 |Account │
+                                 │ TCP    |
+                                 | Relay  │
                                  └────────┘
                                  Azure Relay
                                   Namespace
