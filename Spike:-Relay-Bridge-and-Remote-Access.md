@@ -1,6 +1,6 @@
 Deploy [Relay Bridge](https://github.com/Azure/azure-relay-bridge) in a spoke vnet and attempt SSH/RDP connectivity. If amenable, we can bundle this into the ark client install to enable RDP/SSH connectivity:
 
-
+```
             Private Network A│          │Private Network B
                              │          │
                              │          │
@@ -17,4 +17,4 @@ Deploy [Relay Bridge](https://github.com/Azure/azure-relay-bridge) in a spoke vn
                                  └────────┘
                                  Azure Relay
                                   Namespace
-
+```
